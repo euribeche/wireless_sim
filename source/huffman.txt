@@ -40,11 +40,14 @@ symbol freq: {'0110': 25, '0111': 15, '0010': 12, '0000': 9, '0101': 6, '0100': 
 the huffman tree is seen below. note that every node adds a 0 if its to the left and a 1 if its to the right.
 take for example "a", it's huffman code is "00", whereas "l" is "111011".
 
+if this tree displays right, you should be able to get each corresponding code by navigating down each of the leaves.
+
+
      ____root______   
     /        ______\______   
 0  /\       /         ____\____
 1 a /\	   /\        /	   ____\___       
 2   b c	  d /\      /\	  /   	   \
-3  		   e /\    f g	 /\ 	  / \
-4 		     h i		j /\	 /\ /\
-5 				          k l	m n o p
+3          e /\    f g	 /\ 	  / \
+4            h i        j /\	 /\ /\
+5                         k l   m n o p
