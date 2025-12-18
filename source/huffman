@@ -1,0 +1,50 @@
+CREATING HUFFMAN CODES
+========================
+a min heap is created from the probability of each symbol occurence
+
+symbol freq: {'0110': 25, '0111': 15, '0010': 12, '0000': 9, '0101': 6, '0100': 4, '1111': 4, '1000': 3, 
+    '0001': 3, '1001': 2, '1010': 2, '0011': 1, '1011': 1, '1110': 1, '1101': 1, '1100': 1}
+
+(a,25) (b,15) (c,12) (d,9) (e,6) (f,4) (g,4) (h,3) (i,3) (j,2) (k,2) (l,1) (m,1) (n,1) (o,1) (p,1)
+
+(a,25) (b,15) (c,12) (d,9) (e,6) (f,4) (g,4) (h,3) (i,3) (j,2) (k,2) (l,1) (m,1) (n,1) (op,2)
+
+(a,25) (b,15) (c,12) (d,9) (e,6) (f,4) (g,4) (h,3) (i,3) (j,2) (k,2) (l,1) (mn,2) (op,2)
+
+(a,25) (b,15) (c,12) (d,9) (e,6) (f,4) (g,4) (h,3) (i,3) (j,2) (kl,3) (mn,2) (op,2)
+
+(a,25) (b,15) (c,12) (d,9) (e,6) (f,4) (g,4) (h,3) (i,3) (j,2) (kl,3) (mnop,4)
+
+(a,25) (b,15) (c,12) (d,9) (e,6) (f,4) (g,4) (h,3) (i,3) (jkl,5) (mnop,4)
+
+(a,25) (b,15) (c,12) (d,9) (e,6) (f,4) (g,4) (hi,6) (jkl,5) (mnop,4)
+
+(a,25) (b,15) (c,12) (d,9) (e,6) (fg,8) (hi,6) (jkl,5) (mnop,4)
+
+(a,25) (b,15) (c,12) (d,9) (e,6) (fg,8) (hi,6) (jklmnop,9)
+
+(a,25) (b,15) (c,12) (d,9) (ehi,12) (fg,8) (jklmnop,9)
+
+(a,25) (b,15) (c,12) (d,9) (ehi,12) (fgjklmnop,17)
+
+(a,25) (b,15) (c,12) (dehi,21) (fgjklmnop,17)
+
+(a,25) (bc,27) (dehi,21) (fgjklmnop,17)
+
+(a,25) (bc,27) (dehifgjklmnop,38)
+
+(abc,52) (dehifgjklmnop,38)
+
+(abcdehifgjklmnop,90)
+
+the huffman tree is seen below. note that every node adds a 0 if its to the left and a 1 if its to the right.
+take for example "a", it's huffman code is "00", whereas "l" is "111011".
+
+     ____root______   
+    /        ______\______   
+0  /\       /         ____\____
+1 a /\	   /\        /	   ____\___       
+2   b c	  d /\      /\	  /   	   \
+3  		   e /\    f g	 /\ 	  / \
+4 		     h i		j /\	 /\ /\
+5 				          k l	m n o p
